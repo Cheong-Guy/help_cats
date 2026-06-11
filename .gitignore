@@ -1,0 +1,41 @@
+# Java/Spring Boot 后端忽略
+target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/
+wrapper/
+logs/
+*.log
+
+# 前端Node.js忽略
+node_modules/
+dist/
+build/
+.npm
+.yarn-integrity
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEA/编辑器忽略
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Docker/系统忽略
+docker-compose.override.yml
+*.pid
+*.seed
+*.pid.lock
+Thumbs.db
